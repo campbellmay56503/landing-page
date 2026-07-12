@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ANH KIM CORP - Công ty cổ phần đầu tư xuất nhập khẩu, sản xuất nội thất gỗ và sắt chất lượng cao tại Bình Dương.">
+  <title>ANH KIM CORP | Đầu Tư Xuất Nhập Khẩu & Sản Xuất Nội Thất</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --gold: #c9a227;
+      --gold-light: #e8c547;
+      --gold-dark: #9a7b1a;
+      --navy: #0d1b2a;
+      --navy-mid: #1b2838;
+      --navy-light: #243447;
+      --white: #ffffff;
+      --gray-100: #f4f5f7;
+      --gray-200: #e8eaed;
+      --gray-400: #9aa0a6;
+      --gray-600: #5f6368;
+      --text: #2c3e50;
+      --shadow: 0 4px 24px rgba(13, 27, 42, 0.12);
+      --shadow-lg: 0 12px 48px rgba(13, 27, 42, 0.18);
+      --radius: 12px;
+      --transition: 0.3s ease;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Be Vietnam Pro', sans-serif;
+      color: var(--text);
+      line-height: 1.7;
+      background: var(--white);
+      overflow-x: hidden;
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: rgba(13, 27, 42, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(201, 162, 39, 0.2);
+      transition: var(--transition);
+    }
+
+    header.scrolled { box-shadow: var(--shadow); }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--white);
+    }
+
+    .logo-icon {
+      width: 44px;
+      height: 44px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 18px;
+      color: var(--navy);
+    }
+
+    .logo-text { line-height: 1.2; }
+    .logo-text .brand { font-weight: 700; font-size: 16px; letter-spacing: 0.5px; }
+    .logo-text .sub { font-size: 11px; color: var(--gold-light); font-weight: 400; }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 32px;
+    }
+
+    nav a {
+      color: rgba(255,255,255,0.85);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: var(--transition);
+      position: relative;
+    }
+
+    nav a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--gold);
+      transition: var(--transition);
+    }
+
+    nav a:hover { color: var(--gold-light); }
+    nav a:hover::after { width: 100%; }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+    }
+
+    .menu-toggle span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--white);
+      margin: 5px 0;
+      transition: var(--transition);
+    }
+
+    /* Hero */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 50%, #1a2f45 100%);
+      position: relative;
+      overflow: hidden;
+      padding-top: 72px;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse at 20% 50%, rgba(201,162,39,0.08) 0%, transparent 50%),
+        radial-gradient(ellipse at 80% 20%, rgba(201,162,39,0.05) 0%, transparent 40%);
+    }
+
+    .hero-pattern {
+      position: absolute;
+      inset: 0;
+      opacity: 0.03;
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23c9a227' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      padding: 80px 0;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(201,162,39,0.15);
+      border: 1px solid rgba(201,162,39,0.3);
+      color: var(--gold-light);
+      padding: 6px 16px;
+      border-radius: 100px;
+      font-size: 13px;
+      font-weight: 500;
+      margin-bottom: 24px;
+    }
+
+    .hero-badge .dot {
+      width: 8px;
+      height: 8px;
+      background: #4ade80;
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span { color: var(--gold); }
+
+    .hero-desc {
+      color: rgba(255,255,255,0.75);
+      font-size: 17px;
+      margin-bottom: 36px;
+      max-width: 520px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 28px;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: var(--transition);
+      cursor: pointer;
+      border: none;
+      font-family: inherit;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: var(--navy);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(201,162,39,0.35);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border: 2px solid rgba(255,255,255,0.3);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--gold);
+      color: var(--gold-light);
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .stat-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: var(--radius);
+      padding: 28px;
+      backdrop-filter: blur(8px);
+      transition: var(--transition);
+    }
+
+    .stat-card:hover {
+      border-color: rgba(201,162,39,0.3);
+      transform: translateY(-4px);
+    }
+
+    .stat-card .number {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--gold);
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .stat-card .label {
+      font-size: 13px;
+      color: rgba(255,255,255,0.6);
+      line-height: 1.4;
+    }
+
+    /* Sections */
+    section { padding: 100px 0; }
+
+    .section-header {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 60px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      color: var(--gold-dark);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.8rem, 4vw, 2.4rem);
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 16px;
+    }
+
+    .section-header p {
+      color: var(--gray-600);
+      font-size: 16px;
+    }
+
+    /* About */
+    .about { background: var(--gray-100); }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .about-image {
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      aspect-ratio: 4/3;
+      background: linear-gradient(135deg, var(--navy-mid), var(--navy-light));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .about-image-inner {
+      text-align: center;
+      padding: 40px;
+    }
+
+    .about-image-inner .year {
+      font-size: 5rem;
+      font-weight: 700;
+      color: var(--gold);
+      line-height: 1;
+    }
+
+    .about-image-inner .since {
+      color: rgba(255,255,255,0.7);
+      font-size: 18px;
+      margin-top: 8px;
+    }
+
+    .about-content h3 {
+      font-size: 1.5rem;
+      color: var(--navy);
+      margin-bottom: 20px;
+    }
+
+    .about-content p {
+      color: var(--gray-600);
+      margin-bottom: 16px;
+    }
+
+    .about-features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 28px;
+    }
+
+    .about-feature {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .about-feature .icon {
+      width: 40px;
+      height: 40px;
+      background: rgba(201,162,39,0.12);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: var(--gold-dark);
+      font-size: 18px;
+    }
+
+    .about-feature h4 {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 2px;
+    }
+
+    .about-feature p {
+      font-size: 13px;
+      color: var(--gray-400);
+      margin: 0;
+    }
+
+    /* Services */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius);
+      padding: 36px 28px;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+      transform: scaleX(0);
+      transition: var(--transition);
+    }
+
+    .service-card:hover {
+      box-shadow: var(--shadow-lg);
+      transform: translateY(-6px);
+      border-color: transparent;
+    }
+
+    .service-card:hover::before { transform: scaleX(1); }
+
+    .service-icon {
+      width: 56px;
+      height: 56px;
+      background: linear-gradient(135deg, rgba(201,162,39,0.15), rgba(201,162,39,0.05));
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      margin-bottom: 20px;
+    }
+
+    .service-card h3 {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .service-card p {
+      font-size: 14px;
+      color: var(--gray-600);
+      line-height: 1.6;
+    }
+
+    .service-card ul {
+      list-style: none;
+      margin-top: 16px;
+    }
+
+    .service-card li {
+      font-size: 13px;
+      color: var(--gray-600);
+      padding: 4px 0;
+      padding-left: 20px;
+      position: relative;
+    }
+
+    .service-card li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    /* Legal */
+    .legal { background: var(--navy); color: var(--white); }
+
+    .legal .section-tag { color: var(--gold-light); }
+    .legal .section-header h2 { color: var(--white); }
+    .legal .section-header p { color: rgba(255,255,255,0.65); }
+
+    .legal-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .legal-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: var(--radius);
+      padding: 28px;
+    }
+
+    .legal-card .label {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--gold-light);
+      margin-bottom: 8px;
+    }
+
+    .legal-card .value {
+      font-size: 15px;
+      font-weight: 500;
+      line-height: 1.5;
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+    }
+
+    .contact-info h3 {
+      font-size: 1.5rem;
+      color: var(--navy);
+      margin-bottom: 24px;
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .contact-item .icon {
+      width: 48px;
+      height: 48px;
+      background: rgba(201,162,39,0.12);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+
+    .contact-item h4 {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .contact-item p, .contact-item a {
+      font-size: 14px;
+      color: var(--gray-600);
+      text-decoration: none;
+      line-height: 1.5;
+    }
+
+    .contact-item a:hover { color: var(--gold-dark); }
+
+    .contact-form {
+      background: var(--gray-100);
+      border-radius: var(--radius);
+      padding: 36px;
+    }
+
+    .contact-form h3 {
+      font-size: 1.2rem;
+      color: var(--navy);
+      margin-bottom: 24px;
+    }
+
+    .form-group { margin-bottom: 16px; }
+
+    .form-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 16px;
+      border: 1px solid var(--gray-200);
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 14px;
+      transition: var(--transition);
+      background: var(--white);
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(201,162,39,0.15);
+    }
+
+    .form-group textarea { resize: vertical; min-height: 120px; }
+
+    /* Footer */
+    footer {
+      background: var(--navy);
+      color: rgba(255,255,255,0.6);
+      padding: 48px 0 24px;
+      border-top: 1px solid rgba(201,162,39,0.15);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 24px;
+      margin-bottom: 32px;
+    }
+
+    .footer-brand .brand {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+
+    .footer-brand p { font-size: 13px; max-width: 360px; }
+
+    .footer-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .footer-links a {
+      color: rgba(255,255,255,0.6);
+      text-decoration: none;
+      font-size: 13px;
+      transition: var(--transition);
+    }
+
+    .footer-links a:hover { color: var(--gold-light); }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.08);
+      padding-top: 24px;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    /* Mobile nav */
+    @media (max-width: 900px) {
+      .hero-content { grid-template-columns: 1fr; gap: 40px; }
+      .hero-stats { grid-template-columns: repeat(2, 1fr); }
+      .about-grid { grid-template-columns: 1fr; }
+      .services-grid { grid-template-columns: 1fr; }
+      .legal-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+
+      nav ul {
+        position: fixed;
+        top: 72px;
+        left: 0;
+        right: 0;
+        background: var(--navy);
+        flex-direction: column;
+        padding: 24px;
+        gap: 0;
+        transform: translateY(-120%);
+        opacity: 0;
+        transition: var(--transition);
+        border-bottom: 1px solid rgba(201,162,39,0.2);
+      }
+
+      nav ul.open {
+        transform: translateY(0);
+        opacity: 1;
+      }
+
+      nav ul li { border-bottom: 1px solid rgba(255,255,255,0.08); }
+      nav ul a { display: block; padding: 16px 0; }
+
+      .menu-toggle { display: block; }
+    }
+
+    @media (max-width: 600px) {
+      .about-features { grid-template-columns: 1fr; }
+      .hero-stats { grid-template-columns: 1fr; }
+      section { padding: 72px 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header id="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <div class="logo-icon">AK</div>
+        <div class="logo-text">
+          <div class="brand">ANH KIM CORP</div>
+          <div class="sub">Import · Export · Investment</div>
+        </div>
+      </a>
+      <nav>
+        <ul id="nav-menu">
+          <li><a href="#home">Trang chủ</a></li>
+          <li><a href="#about">Giới thiệu</a></li>
+          <li><a href="#services">Sản phẩm</a></li>
+          <li><a href="#legal">Pháp lý</a></li>
+          <li><a href="#contact">Liên hệ</a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-pattern"></div>
+    <div class="container hero-content">
+      <div>
+        <div class="hero-badge">
+          <span class="dot"></span>
+          Đang hoạt động · Thành lập 2016
+        </div>
+        <h1>Đầu Tư Xuất Nhập Khẩu <span>&amp; Sản Xuất Nội Thất</span></h1>
+        <p class="hero-desc">
+          Công ty cổ phần hàng đầu tại Bình Dương, chuyên sản xuất nội thất gỗ và sắt chất lượng cao,
+          đồng thời hoạt động trong lĩnh vực đầu tư và xuất nhập khẩu.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Liên hệ ngay</a>
+          <a href="#services" class="btn btn-outline">Xem sản phẩm</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-card">
+          <div class="number">150 tỷ</div>
+          <div class="label">Vốn điều lệ (VND)</div>
+        </div>
+        <div class="stat-card">
+          <div class="number">2016</div>
+          <div class="label">Năm thành lập</div>
+        </div>
+        <div class="stat-card">
+          <div class="number">15 triệu</div>
+          <div class="label">Cổ phần phát hành</div>
+        </div>
+        <div class="stat-card">
+          <div class="number">0313720648</div>
+          <div class="label">Mã số doanh nghiệp</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Về chúng tôi</span>
+        <h2>CÔNG TY CỔ PHẦN ĐẦU TƯ XUẤT NHẬP KHẨU ÁNH KIM</h2>
+        <p>ANH KIM IMPORT EXPORT INVESTMENT CORPORATION — Doanh nghiệp uy tín, hoạt động ổn định tại khu công nghiệp Phú Tân, Bình Dương.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-image">
+          <div class="about-image-inner">
+            <div class="year">2016</div>
+            <div class="since">Thành lập từ năm</div>
+          </div>
+        </div>
+        <div class="about-content">
+          <h3>Cam kết chất lượng &amp; uy tín</h3>
+          <p>
+            Công ty cổ phần ngoài nhà nước, được thành lập ngày 28/03/2016 và đang hoạt động liên tục
+            tại Khu Công nghiệp Phú Tân, Thành phố Thủ Dầu Một, Tỉnh Bình Dương.
+          </p>
+          <p>
+            Với vốn điều lệ 150 tỷ đồng và đội ngũ chuyên nghiệp, chúng tôi tập trung vào sản xuất
+            nội thất gỗ, sắt và các hoạt động đầu tư xuất nhập khẩu, phục vụ thị trường trong nước
+            và quốc tế.
+          </p>
+          <div class="about-features">
+            <div class="about-feature">
+              <div class="icon">🏭</div>
+              <div>
+                <h4>Nhà máy hiện đại</h4>
+                <p>KCN Phú Tân, Bình Dương</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="icon">📋</div>
+              <div>
+                <h4>Pháp lý minh bạch</h4>
+                <p>ĐKKD chính thức</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="icon">🪑</div>
+              <div>
+                <h4>Nội thất đa dạng</h4>
+                <p>Gỗ &amp; sắt chất lượng</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="icon">🌏</div>
+              <div>
+                <h4>Xuất nhập khẩu</h4>
+                <p>Thị trường quốc tế</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Sản phẩm &amp; Dịch vụ</span>
+        <h2>Lĩnh vực hoạt động chính</h2>
+        <p>Chuyên sản xuất nội thất và hoạt động đầu tư xuất nhập khẩu với tiêu chuẩn chất lượng cao.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🪵</div>
+          <h3>Nội thất gỗ</h3>
+          <p>Sản xuất giường, tủ, bàn, ghế, kệ bằng gỗ tự nhiên và gỗ công nghiệp.</p>
+          <ul>
+            <li>Giường ngủ các loại</li>
+            <li>Tủ quần áo, tủ bếp</li>
+            <li>Bàn ghế phòng khách</li>
+            <li>Kệ trang trí, kệ sách</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🔩</div>
+          <h3>Nội thất sắt</h3>
+          <p>Sản xuất giường, tủ, bàn, ghế, kệ bằng sắt bền bỉ, thiết kế hiện đại.</p>
+          <ul>
+            <li>Giường sắt công nghiệp</li>
+            <li>Tủ sắt văn phòng</li>
+            <li>Bàn ghế sắt nghệ thuật</li>
+            <li>Kệ kho, kệ trưng bày</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🚢</div>
+          <h3>Đầu tư &amp; Xuất nhập khẩu</h3>
+          <p>Hoạt động đầu tư và xuất nhập khẩu hàng hóa, kết nối thị trường trong và ngoài nước.</p>
+          <ul>
+            <li>Xuất khẩu nội thất</li>
+            <li>Nhập khẩu nguyên liệu</li>
+            <li>Đầu tư phát triển sản xuất</li>
+            <li>Hợp tác quốc tế</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Legal -->
+  <section class="legal" id="legal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Thông tin pháp lý</span>
+        <h2>Thông tin đăng ký doanh nghiệp</h2>
+        <p>Doanh nghiệp được đăng ký và quản lý theo quy định pháp luật Việt Nam.</p>
+      </div>
+      <div class="legal-grid">
+        <div class="legal-card">
+          <div class="label">Tên công ty</div>
+          <div class="value">CÔNG TY CỔ PHẦN ĐẦU TƯ XUẤT NHẬP KHẨU ÁNH KIM</div>
+        </div>
+        <div class="legal-card">
+          <div class="label">Tên quốc tế</div>
+          <div class="value">ANH KIM IMPORT EXPORT INVESTMENT CORPORATION</div>
+        </div>
+        <div class="legal-card">
+          <div class="label">Tên viết tắt</div>
+          <div class="value">ANH KIM CORP</div>
+        </div>
+        <div class="legal-card">
+          <div class="label">Mã số doanh nghiệp</div>
+          <div class="value">0313720648</div>
+        </div>
+        <div class="legal-card">
+          <div class="label">Loại hình doanh nghiệp</div>
+          <div class="value">Công ty cổ phần</div>
+        </div>
+        <div class="legal-card">
+          <div class="label">Ngày thành lập</div>
+          <div class="value">28/03/2016 · Điều lệ lần thứ 7: 26/08/2022</div>
+        </div>
+        <div class="legal-card">
+          <div class="label">Vốn điều lệ</div>
+          <div class="value">150.000.000.000 VND (Mệnh giá: 10.000 VND/cổ phần · 15.000.000 cổ phần)</div>
+        </div>
+        <div class="legal-card">
+          <div class="label">Người đại diện pháp luật</div>
+          <div class="value">LÊ THỊ THU BA — Tổng Giám đốc</div>
+        </div>
+        <div class="legal-card">
+          <div class="label">Tình trạng hoạt động</div>
+          <div class="value">Đang hoạt động</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Liên hệ</span>
+        <h2>Kết nối với chúng tôi</h2>
+        <p>Liên hệ trực tiếp để được tư vấn sản phẩm và hợp tác kinh doanh.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Thông tin liên hệ</h3>
+          <div class="contact-item">
+            <div class="icon">📍</div>
+            <div>
+              <h4>Trụ sở chính</h4>
+              <p>Lô 9, Đường D4, Khu Công nghiệp Phú Tân, Khu 4,<br>
+                 Phường Hoà Phú, Thành phố Thủ Dầu Một,<br>
+                 Tỉnh Bình Dương, Việt Nam</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon">📞</div>
+            <div>
+              <h4>Điện thoại</h4>
+              <p><a href="tel:+84562430876">+84 562 430 876</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon">✉️</div>
+            <div>
+              <h4>Email</h4>
+              <p><a href="mailto:campbellmay56503@gmail.com">campbellmay56503@gmail.com</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon">🏢</div>
+            <div>
+              <h4>Mã số thuế</h4>
+              <p>0313720648</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon">⏰</div>
+            <div>
+              <h4>Giờ làm việc</h4>
+              <p>Thứ 2 – Thứ 6: 8:00 – 17:00<br>Thứ 7: 8:00 – 12:00</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form">
+          <h3>Gửi yêu cầu tư vấn</h3>
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="name">Họ và tên</label>
+              <input type="text" id="name" name="name" placeholder="Nhập họ và tên" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Số điện thoại</label>
+              <input type="tel" id="phone" name="phone" placeholder="Nhập số điện thoại" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="Nhập email">
+            </div>
+            <div class="form-group">
+              <label for="message">Nội dung</label>
+              <textarea id="message" name="message" placeholder="Mô tả nhu cầu của bạn..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Gửi liên hệ</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="brand">ANH KIM CORP</div>
+          <p>CÔNG TY CỔ PHẦN ĐẦU TƯ XUẤT NHẬP KHẨU ÁNH KIM — Sản xuất nội thất &amp; xuất nhập khẩu uy tín tại Bình Dương.</p>
+        </div>
+        <ul class="footer-links">
+          <li><a href="#home">Trang chủ</a></li>
+          <li><a href="#about">Giới thiệu</a></li>
+          <li><a href="#services">Sản phẩm</a></li>
+          <li><a href="#contact">Liên hệ</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 ANH KIM IMPORT EXPORT INVESTMENT CORPORATION. Mã số DN: 0313720648. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const header = document.getElementById('header');
+    const menuToggle = document.getElementById('menu-toggle');
+    const navMenu = document.getElementById('nav-menu');
+
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    menuToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('open');
+    });
+
+    navMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navMenu.classList.remove('open'));
+    });
+
+    document.getElementById('contact-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      alert('Cảm ơn ' + name + '! Yêu cầu của bạn đã được ghi nhận. Chúng tôi sẽ liên hệ sớm nhất.');
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
